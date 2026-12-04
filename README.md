@@ -1,5 +1,9 @@
 # NOVA HIGH SCHOOL
 
+## Overview
+
+Responsive navigation, modular CSS, card-based layouts, W3C-valid markup, and GitHub Pages hosting.
+
 NOVA HIGH SCHOOL is a multi-page website for a school's open house day (Journée Portes Ouvertes 2025). It allows visitors to easily navigate between information about the program, activities, registration, and contact details.
 
 ## Features
